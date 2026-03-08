@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Womens_Day_Website/static/css/main.e6fef11a.css",
+    "main.js": "/Womens_Day_Website/static/js/main.ebca2296.js",
+    "static/js/453.c337ea79.chunk.js": "/Womens_Day_Website/static/js/453.c337ea79.chunk.js",
+    "index.html": "/Womens_Day_Website/index.html",
+    "main.e6fef11a.css.map": "/Womens_Day_Website/static/css/main.e6fef11a.css.map",
+    "main.ebca2296.js.map": "/Womens_Day_Website/static/js/main.ebca2296.js.map",
+    "453.c337ea79.chunk.js.map": "/Womens_Day_Website/static/js/453.c337ea79.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6fef11a.css",
+    "static/js/main.ebca2296.js"
+  ]
+}
